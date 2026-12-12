@@ -13,7 +13,7 @@ const ParticleBackground = dynamic(
 const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
-  title: 'CrawlX - Advanced Web Scraping Platform',
+  title: 'CrawlX - Advanced AI-Powered Web Scraping Platform',
   description: 'Scrape any website with AI-powered content extraction',
 }
 
