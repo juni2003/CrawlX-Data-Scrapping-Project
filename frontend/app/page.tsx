@@ -59,7 +59,7 @@ export default function DashboardPage() {
 
   const StatCard = ({ icon: Icon, label, value, color }: any) => (
     <div className="card p-6 hover:scale-105 transform transition-all duration-300 animate-float">
-      <div className="flex items-center justify-between">
+      <div className="flex items-center justify-between p-1">
         <div>
           <p className="text-gray-500 dark:text-gray-400 text-sm">{label}</p>
           <p className={`text-3xl font-bold mt-2 ${color}`}>{value}</p>
