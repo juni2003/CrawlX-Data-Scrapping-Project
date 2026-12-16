@@ -17,7 +17,7 @@ export default function DashboardPage() {
 
   useEffect(() => {
     loadStats();
-    const interval = setInterval(loadStats, 10000); // Refresh every 10s
+    const interval = setInterval(loadStats, 15000); // Refresh every 15s
     return () => clearInterval(interval);
   }, []);
 
