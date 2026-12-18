@@ -48,7 +48,7 @@ export default function DashboardPage() {
     try {
       setIsScraping(true);
       await apiClient.runScrapers({});
-      alert('Scrapers started successfully! Data items will appear shortly.');
+      alert('Scrapers started successfully! New data items will appear shortly.');
       setTimeout(loadStats, 3000);
     } catch (error) {
       alert('Failed to start scrapers');
