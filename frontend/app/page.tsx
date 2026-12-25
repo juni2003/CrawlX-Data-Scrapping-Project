@@ -51,7 +51,7 @@ export default function DashboardPage() {
       alert('Scrapers started successfully! New data items will appear in your dashboard shortly.');
       setTimeout(loadStats, 3000);
     } catch (error) {
-      alert('Failed to start scrapers');
+      alert('Failed to start scrapers. Please check your connection.');
     } finally {
       setIsScraping(false);
     }
