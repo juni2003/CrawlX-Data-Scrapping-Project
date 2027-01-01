@@ -14,7 +14,7 @@ const inter = Inter({ subsets: ['latin'] })
 
 export const metadata: Metadata = {
   title: 'CrawlX - Advanced AI-Powered Web Scraping Platform',
-  description: 'Scrape any website with AI-powered content extraction',
+  description: 'Effortlessly scrape any website with AI-powered content extraction',
 }
 
 export default function RootLayout({
